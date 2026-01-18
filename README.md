@@ -1,4 +1,5 @@
 # 🛡️ Hybrid AI-Blockchain Phishing Defense System
+# Please Contact this mail {eshakhil6@gmail.com} for more information
 
 ![Build Status](https://img.shields.io/badge/build-passing-brightgreen)
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
@@ -7,6 +8,7 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 > A decentralized, privacy-preserving cybersecurity framework combining CNN-LSTM Deep Learning for detection and Ethereum Smart Contracts for immutable threat intelligence.
+
 
 ## 📖 Overview
 
